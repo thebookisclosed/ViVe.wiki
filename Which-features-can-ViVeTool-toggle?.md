@@ -15,9 +15,9 @@ Features have 4 states that they can ship in:
 - Always Disabled
 - Always Enabled
 
-When a feature ships in one of the *By Default* states, the binary housing this features will contain two code paths - one for the Disabled scenario and one for the Enabled scenario. Toggling these features will produce noticeable changes.
+When a feature ships in one of the *By Default* states, the binary housing this feature will contain two code paths - one for the Disabled scenario and one for the Enabled scenario. Toggling these features will produce noticeable changes.
 
-When a feature ships in one of the *Always* states, toggling it will have no real effect.
+When a feature ships in one of the *Always* states, toggling it will have no real effect as there's no secondary code path present anymore.
 
 Just like the presence of a feature, the shipping state is also something configured at compile time. That is why a feature can either lose or gain the ability to be toggled from one build to another, or in some cases simply thanks to a cumulative update.
 
